@@ -7,7 +7,7 @@
 
 **Weekly 1:**
 1. [Product Vision Board](https://github.com/user-attachments/assets/a9de1835-b7e9-4255-b2fd-b373d8aaf7af)
-
+2. [Requirements prioritization](https://github.com/AGR-23/WaveHeaven/wiki/Requirements)
 
 **Weekly 2:**
 1. [Domain Model](https://github.com/user-attachments/assets/f5eeb4ce-f20b-452c-b063-4682d19b7ca3)
