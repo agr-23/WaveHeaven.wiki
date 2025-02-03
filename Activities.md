@@ -1,0 +1,1 @@
+The Activities section outlines the key processes and interactions in WaveHeaven.
