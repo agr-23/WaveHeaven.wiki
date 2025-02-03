@@ -1,4 +1,4 @@
-## Must have
+## Sprint 1 and 2 – Core Functionality - Must have
 
 - Microphone access.
 - Automatic volume adjustment.
@@ -8,14 +8,14 @@
 - Volume adjustment should be gradual to avoid sudden changes.
 - Generate reports on how long the user has been exposed to certain volume levels.
 
-## Should have
+## Sprint 3 – User Experience & Insights - Should have
 
 - Login.
 - Periodic hearing test.
 - Support for wired and wireless headphones.
 - Intuitive interface.
 
-## Could have
+## Sprint 4 – Personalization & Customization - Could have
 
 - Equalizer.
 - APIs.
