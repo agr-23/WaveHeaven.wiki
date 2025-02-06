@@ -161,7 +161,9 @@ The app will be designed to be accessible, considering users with varying levels
 
 **Microphone Input:**
 Raw audio data from the user’s microphone (via MediaDevices.getUserMedia()).
+
 Sample rate: 44.1 kHz or 48 kHz.
+
 Format: PCM (Pulse Code Modulation).
 
 **External Noise Data:**
