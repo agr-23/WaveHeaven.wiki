@@ -3,6 +3,10 @@
 ****
 
 # **Reports**
+#### 1. Weekly meetings
+
+
+#### 2. Retrospective
 ****
 
 # **Activities**
