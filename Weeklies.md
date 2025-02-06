@@ -28,3 +28,13 @@
 **2. This week:** The task was to work on the requirements, organize the vision board, and make progress on Deliverable 1.
 
 **3. Obstacle:**  The issue I encountered was some delays when it came to submitting my part of the work.
+
+## Weekly 2 - 05/02/2025
+
+Jean Carlo Londoño:
+
+1. Last week: Last week, my teammates and I developed the requirements in the classroom, divided tasks, and I was assigned to create the domain model. 
+
+2. This week: This week, I completed the domain model and uploaded it to the wiki, fulfilling my part of the work. Additionally, I met with my teammates to discuss the weekly meeting and reflect on how we are progressing.
+
+3. Obstacle: The main obstacle I see so far is that we started off on the wrong foot since we were not careful with the delivery dates. However, we hope to improve.
