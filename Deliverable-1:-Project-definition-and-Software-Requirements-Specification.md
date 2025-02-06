@@ -157,24 +157,24 @@ The app will be designed to be accessible, considering users with varying levels
 
 ## a) Sample input/output formats:
 
-**Input Formats**
+### Input Formats
 
-_Microphone Input:_
+**Microphone Input:**
 Raw audio data from the user’s microphone (via MediaDevices.getUserMedia()).
 Sample rate: 44.1 kHz or 48 kHz.
 Format: PCM (Pulse Code Modulation).
 
-_External Noise Data:_
+**External Noise Data:**
 Decibel levels calculated from the microphone input.
 Example: `"noiseLevel": 65 // Range: 0-100`
 
-**Output Formats**
+### Output Formats
 
-_Volume Adjustment:_
+**Volume Adjustment:**
 Adjusted volume level sent to the user’s headphones.
 Example: `"adjustedVolume": 75 // Range: 0-100`
 
-_API Responses:_
+**API Responses:**
 YouTube/Spotify API responses for playback control.
 Example:
 `{`
@@ -184,7 +184,7 @@ Example:
   `"volume": 80`
 `}`
 
-**Cost Analysis:**
+### Cost Analysis:
 - API usage costs (YouTube, Spotify): Variable based on usage.
 - Hosting Costs.
 
