@@ -4,7 +4,7 @@
 
 # **Reports**
 #### 1. Weekly meetings
-
+i. [Weekly 1: 2025‐01‐30](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-1---30012025)
 
 #### 2. Retrospective
 ****
