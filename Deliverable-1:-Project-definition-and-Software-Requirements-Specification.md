@@ -1,0 +1,154 @@
+# **1. Introduction**
+
+## 1.1  Purpose
+The purpose of the WaveHeaven project is to address the growing concern of noise-induced hearing loss caused by prolonged headphone usage in noisy environments. This issue often arises when users increase the volume of their audio devices to compensate for ambient noise, unknowingly exposing themselves to harmful sound levels. WaveHeaven was developed to provide a solution by dynamically adjusting music volume based on real-time environmental noise levels. The project aims to mitigate the risk of irreversible hearing damage, promote auditory health, and enhance the overall listening experience. WaveHeaven is designed to assist individuals who frequently use headphones in changing environments, such as commuters, students, office workers, and music enthusiasts, by offering an automated, adaptive, and user-friendly solution that prioritizes both safety and convenience.
+
+## 1.2 Scope
+### a) Product Name:
+WaveHeaven – A smart mobile application that automatically adjusts music volume based on ambient noise levels to protect users' hearing health.
+WaveHeaven will offer the following functionalities:
+
+### b) Product Features:
+
+WaveHeaven will provide users with an intelligent and adaptive audio experience by offering the following key features:
+- Real-time ambient noise analysis using the device’s microphone.
+
+- Automatic music volume adjustment to ensure an optimal listening experience without manual intervention.
+
+- Integration with popular music platforms for seamless audio control.
+
+- Adaptive settings for different environments, allowing the app to learn and optimize volume preferences over time.
+
+- Volume increase in quiet environments to maintain a balanced experience.
+
+- User-friendly interface for quick access to volume settings and feedback.
+
+- Safety notifications to alert users when noise levels reach thresholds that could damage hearing.
+
+### c) Software Application:
+WaveHeaven is designed for individuals who frequently listen to music in noisy environments, such as public transportation, gyms, or workplaces. It caters to:
+
+- Young people and adults who are regular music listeners.
+
+- People using headphones in high-noise environments and looking for an automated solution.
+
+- Users with sensitive hearing who require precise volume adjustments to prevent discomfort or damage.
+
+#### Benefits:
+
+- Prevents hearing damage by maintaining safe volume levels.
+- Eliminates the need for manual adjustments, providing a seamless listening experience.
+- Ensures sound clarity in different noise conditions.
+- Improves quality of life through innovative audio management.
+
+#### Objectives and Goals:
+
+- Provide an intelligent and effortless volume adjustment system.
+- Ensure user safety by reducing exposure to harmful noise levels.
+- Position WaveHeaven as a pioneering technology in the music and wellness market.
+- Attract partnerships with music streaming services and hearing aid manufacturers.
+
+### d) Consistency with Higher-Level Specifications:
+The scope of WaveHeaven aligns with the team’s vision of protecting hearing health while improving the music experience. The decision to develop a web application ensures broader accessibility without requiring mobile installation. The product is designed to meet the needs of users who seek an adaptive, seamless, and intuitive way to manage their music volume based on their environment, reinforcing its value in entertainment and health-conscious markets.
+
+## 1.3 Product Overview
+### 1.3.1 Product perspective
+WaveHeaven is an innovative, web-based platform designed to protect users' hearing by automatically adjusting music volume in response to ambient noise levels. The system will be developed using Django, which will handle the core server-side logic, manage the processing of audio preferences, and facilitate communication with the MySQL database where user profiles and noise levels will be stored. Bootstrap will be used to ensure the platform is responsive and user-friendly across various devices and screen sizes, creating a clean, intuitive interface that prioritizes the user experience.
+
+The backend will rely on Python to process ambient noise data and adjust audio settings accordingly in real time. OpenAI's GPT-3.5 API will be integrated to offer personalized, AI-generated suggestions for users, such as adjusting their music preferences based on their listening history and noise environment. MySQL will store essential data, such as user settings, environmental noise levels, and usage patterns, allowing for consistent, personalized interactions.
+
+To facilitate smooth collaboration and version tracking, GitHub will be used as the version control system, ensuring that the development process remains transparent and organized. The most crucial interaction within the system will occur between Django and MySQL, with Django orchestrating user requests and interfacing with the database to ensure dynamic and responsive interactions.
+
+WaveHeaven’s design will be adaptable, ensuring compatibility with mobile devices and desktop environments. It will also provide real-time, seamless updates for users who want a hands-free, noise-aware music experience. This platform aims to combine cutting-edge technology with simple usability to enhance users' health and enjoyment.
+
+### 1.3.2 Product functions
+WaveHeaven is designed to provide a seamless and adaptive music experience by adjusting the volume of the audio based on the surrounding noise levels. Its main functions include:
+
+- Real-time volume adjustment: The application automatically adjusts the music volume based on the ambient noise detected through the device’s microphone, ensuring that the user’s hearing is protected while maintaining a consistent and enjoyable listening experience.
+
+- Music platform integration: WaveHeaven integrates with popular music streaming platforms, allowing users to enjoy a fully customized experience without having to manually adjust the volume.
+
+- Noise level detection and analysis: The app continuously analyzes the ambient noise level in the user’s environment, using the device’s microphone to make dynamic adjustments to the audio output in real-time.
+
+- User interface for settings and feedback: A user-friendly interface allows users to customize their experience, adjusting the sensitivity of noise detection and volume control, and provides instant feedback on noise levels with notifications when they exceed safe thresholds.
+
+- Personalized audio adjustments: Over time, the app learns from the user’s environment and preferences, offering personalized volume adjustment profiles for different settings (e.g., public transport, gym, home).
+
+- Environmental adaptation: The app automatically increases the volume when ambient noise is low, ensuring users enjoy their music without compromising hearing safety.
+
+- Notifications and alerts: Users receive notifications when noise levels reach unsafe thresholds, promoting hearing health and preventing excessive exposure to loud sounds.
+
+- Device compatibility: WaveHeaven works across a variety of devices with microphones, ensuring that users can use the platform on smartphones, laptops, or tablets.
+
+- Feedback mechanism: The system allows users to provide feedback about the music experience and volume adjustments, helping to fine-tune the app’s functionality over time.
+### 1.3.3 User characteristics
+
+The target audience for WaveHeaven includes individuals of various ages who are concerned with protecting their hearing while enjoying music in noisy environments. The application is designed to be accessible to a wide range of users, including young adults and adults, with a particular focus on:
+
+**Age Range:** Primarily young adults and adults, aged 18 and above, who frequently listen to music, especially in environments where background noise is common, such as public transport, gyms, and workplaces.
+
+**Technological Familiarity:** Users are expected to have a basic understanding of how to use web applications, including familiarity with navigating websites and interacting with audio settings. While the web will be intuitive and user-friendly, some basic technological knowledge, such as volume control and notification management, is required.
+
+**Hearing Sensitivity:** The app is designed for individuals who are conscious of their hearing health. This includes people with sensitive hearing who may be more susceptible to noise-induced hearing damage, as well as those who want to maintain their hearing health by avoiding prolonged exposure to loud music.
+
+**No Special Disabilities:** The app does not specifically cater to individuals with disabilities, but its accessibility features, such as clear notifications and a straightforward interface, make it usable for a broad audience, including people with mild impairments. The platform will focus on user-friendly design to minimize barriers.
+
+**Music Enthusiasts:** Users will be those who value an optimal music experience and are likely to be using headphones or earphones in noisy environments. They are generally open to adopting new technology to enhance their music listening experience without compromising their hearing.
+
+**Openness to Personalized Features:** Users should be open to having their music volume adjusted automatically based on the environment, trusting the app's algorithms to manage the balance between sound clarity and hearing protection.
+
+### 1.3.4 Limitations
+
+**a) Regulatory Policies:**
+WaveHeaven must comply with local regulations related to data protection, particularly the Ley 1581 de 2012 on the protection of personal data. This law establishes principles for data processing, the rights of users, and the obligations of entities that handle personal data. WaveHeaven must ensure that user data is processed securely, with clear privacy policies, and provide users with the right to access, update, and delete their personal information in accordance with Colombian regulations.
+
+**b) Hardware Limitations:**
+The platform will be web-based, meaning that users' devices (smartphones, tablets, and computers) need to meet the minimum hardware specifications to run the application smoothly. The app will rely on device microphones to detect environmental noise, so the quality of the microphone may impact its performance, particularly on lower-end devices.
+
+**c) Interfaces with Other Applications:**
+The integration of third-party services like OpenAI’s GPT-3 for personalized recommendations, or syncing volume preferences with external apps (such as music platforms), will require the development of proper interfaces. The integration must be seamless, respecting external API limitations and data standards.
+
+**d) Parallel Operation:**
+The application must be capable of adjusting to fluctuating noise levels in real-time, while running concurrently with other apps like music players or streaming services. The software must ensure that changes in the volume or sound profile do not interfere with other audio apps running on the user’s device.
+
+**e) Audit Functions:**
+WaveHeaven will include basic audit functionalities to track users' interactions with the app. These records will be important for understanding user preferences and improving the algorithm, but they must be handled securely to protect user privacy.
+
+**f) Control Functions:**
+Control functions will focus on managing user settings (e.g., sensitivity to noise, preferred volume levels). These functions must be simple and easy to access, allowing users to customize their experience based on their hearing protection needs.
+
+**g) Signal Handshake Protocols:**
+Communication between the app and external systems (such as music services or sound detection APIs) will need to use secure and efficient handshake protocols. The app should implement measures like token-based authentication and encrypted data transmission to ensure secure interactions.
+
+**h) Quality Requirements:**
+Reliability: The app should maintain a high level of reliability, with minimal downtime, to ensure a seamless user experience.
+Response Time: The volume adjustments must occur in real-time, ensuring users experience no delay or lag in the audio response when noise levels change.
+Data Security: All data (including audio levels, user preferences, and usage statistics) must be encrypted and stored securely to prevent unauthorized access.
+
+**i) Criticality of the Application:**
+While WaveHeaven is not a critical service, it plays a key role in preserving users' hearing health and enhancing their music experience. A malfunction in the app’s noise-detection algorithm could result in discomfort or reduced effectiveness, but it won’t endanger user safety.
+
+**j) Safety and Security Considerations:**
+The application will implement robust security measures to protect user data, especially considering the sensitive nature of personal health-related information. The system will also include mechanisms to prevent misuse of personal data, especially in the context of health monitoring.
+
+**k) Physical/Mental Considerations:**
+The app will be designed to be accessible, considering users with varying levels of technological expertise and potential auditory impairments. The user interface will be simple and clear, with features like text size adjustments and color contrast to accommodate users with visual or cognitive challenges.
+
+### 1.4 Definitions
+| **Term**                        | **Definition**                                                                                                                                                             |
+|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **WaveHeaven**                   | A web application designed to adjust the volume of music based on the surrounding noise, helping users protect their hearing health by controlling audio levels.               |
+| **Personal Data**                | Any information that relates to an identified or identifiable individual, such as names, email addresses, and preferences.                                                   |
+| **API**              |Application Programming Interface, a set of tools and protocols that allow applications to communicate with each other.                           |
+| **Django**                    | A high-level Python web framework that allows rapid development of web applications.        |
+| **Microphone API**             | An application programming interface used to access and control a device's microphone to detect environmental sounds. |
+| **MVP**                | Minimum Viable Product, a version of a product that includes only the essential features needed to satisfy early users.                                |
+| **UI** | User Interface, the space where interactions between users and machines occur.                                |
+| **UX**              | User Experience, the perceptions and responses of a user resulting from the use of a product, system, or service.                                                                 |
+| **OpenAI API**             | A set of tools provided by OpenAI for integrating artificial intelligence into third-party applications.                                                    |
+| **Data Processing Agreement**    | A contract between parties that defines how personal data will be processed, ensuring compliance with data protection laws like Ley 1581 in Colombia or GDPR for international users. |
+| **Hearing Protection**           | A key feature of WaveHeaven, ensuring that users' music volumes are adjusted to safe levels based on environmental noise, protecting their hearing health.                      |
+| **MySQL**          |MySQL is an open-source relational database system used in WaveHeaven to store user data, audio preferences, environmental noise data, and usage history. It ensures fast querying and scalability.          |
+| **Bootstrap**                      | Bootstrap is a front-end framework that facilitates the design of responsive web interfaces. It ensures WaveHeaven is mobile-friendly and adapts to various screen sizes, providing an intuitive user experience                 |
+| **Noise Detection**              | The process of capturing and analyzing ambient noise levels using the device's microphone, which is central to WaveHeaven's functionality.                                    |
+| **GitHub**       | GitHub is a version control system used to manage and track changes in the source code. In WaveHeaven, it ensures smooth collaboration among the development team, maintaining transparency and orderly code management.          |
