@@ -134,7 +134,7 @@ The application will implement robust security measures to protect user data, es
 **k) Physical/Mental Considerations:**
 The app will be designed to be accessible, considering users with varying levels of technological expertise and potential auditory impairments. The user interface will be simple and clear, with features like text size adjustments and color contrast to accommodate users with visual or cognitive challenges.
 
-### 1.4 Definitions
+## 1.4 Definitions
 | **Term**                        | **Definition**                                                                                                                                                             |
 |----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **WaveHeaven**                   | A web application designed to adjust the volume of music based on the surrounding noise, helping users protect their hearing health by controlling audio levels.               |
@@ -152,3 +152,26 @@ The app will be designed to be accessible, considering users with varying levels
 | **Bootstrap**                      | Bootstrap is a front-end framework that facilitates the design of responsive web interfaces. It ensures WaveHeaven is mobile-friendly and adapts to various screen sizes, providing an intuitive user experience                 |
 | **Noise Detection**              | The process of capturing and analyzing ambient noise levels using the device's microphone, which is central to WaveHeaven's functionality.                                    |
 | **GitHub**       | GitHub is a version control system used to manage and track changes in the source code. In WaveHeaven, it ensures smooth collaboration among the development team, maintaining transparency and orderly code management.          |
+
+# **2 References**
+
+**a) Sample input/output formats:**
+Input Formats
+
+Microphone Input:
+Raw audio data from the user’s microphone (via MediaDevices.getUserMedia()).
+Sample rate: 44.1 kHz or 48 kHz.
+Format: PCM (Pulse Code Modulation).
+
+External Noise Data:
+Decibel levels calculated from the microphone input.
+Example: "noiseLevel": 65 // Range: 0-100
+
+Output Formats
+
+Volume Adjustment:
+Adjusted volume level sent to the user’s headphones.
+Example: "adjustedVolume": 75 // Range: 0-100
+
+
+**b) Supporting or Background Information:**
