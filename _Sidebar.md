@@ -1,9 +1,11 @@
-**Deliverables**
-****
-**Reports**
+# **Deliverables**
+1. [Deliverable 1: Project definition and Software Requirements Specification](https://github.com/AGR-23/WaveHeaven/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
 ****
 
-**Activities**
+# **Reports**
+****
+
+# **Activities**
 
 **Weekly 1:**
 1. [Product Vision Board](https://github.com/user-attachments/assets/a9de1835-b7e9-4255-b2fd-b373d8aaf7af)
