@@ -160,29 +160,29 @@ The app will be designed to be accessible, considering users with varying levels
 **Input Formats**
 
 Microphone Input:
-Raw audio data from the user’s microphone (via MediaDevices.getUserMedia()).
-Sample rate: 44.1 kHz or 48 kHz.
-Format: PCM (Pulse Code Modulation).
+> Raw audio data from the user’s microphone (via MediaDevices.getUserMedia()).
+> Sample rate: 44.1 kHz or 48 kHz.
+> Format: PCM (Pulse Code Modulation).
 
 External Noise Data:
-Decibel levels calculated from the microphone input.
-Example: "noiseLevel": 65 // Range: 0-100
+> Decibel levels calculated from the microphone input.
+> Example: `"noiseLevel": 65 // Range: 0-100`
 
 **Output Formats**
 
 Volume Adjustment:
-Adjusted volume level sent to the user’s headphones.
-Example: "adjustedVolume": 75 // Range: 0-100
+> Adjusted volume level sent to the user’s headphones.
+> Example: `"adjustedVolume": 75 // Range: 0-100`
 
 API Responses:
-YouTube/Spotify API responses for playback control.
-Example:
-{
-  "status": "success",
-  "action": "play",
-  "track": "Song Name",
-  "volume": 80
-}
+> YouTube/Spotify API responses for playback control.
+> Example:
+> `{`
+>   `"status": "success",`
+>   `"action": "play",`
+>   `"track": "Song Name",`
+>   `"volume": 80`
+> `}`
 
 **Cost Analysis:**
 - API usage costs (YouTube, Spotify): Variable based on usage.
@@ -202,13 +202,13 @@ Example:
 ## c) Description of Problems to Be Solved
 
 **Manual Volume Adjustment:**
-Users often forget or find it inconvenient to adjust volume levels in changing environments.
+> Users often forget or find it inconvenient to adjust volume levels in changing environments.
 **Hearing Protection:**
-Prolonged exposure to high volume levels can cause hearing damage. The software ensures safe listening levels.
+> Prolonged exposure to high volume levels can cause hearing damage. The software ensures safe listening levels.
 **Personalization:**
-Users have different sensitivity levels to noise and volume. The test initial calibration ensures a tailored experience.
+> Users have different sensitivity levels to noise and volume. The test initial calibration ensures a tailored experience.
 **Integration with Streaming Services:**
-Users want seamless control over their music playback without switching between apps.
+> Users want seamless control over their music playback without switching between apps.
 
 ## d) Special Packaging Instructions
 
