@@ -155,8 +155,9 @@ The app will be designed to be accessible, considering users with varying levels
 
 # **2 References**
 
-**a) Sample input/output formats:**
-Input Formats
+## a) Sample input/output formats:
+
+**Input Formats**
 
 Microphone Input:
 Raw audio data from the user’s microphone (via MediaDevices.getUserMedia()).
@@ -167,11 +168,53 @@ External Noise Data:
 Decibel levels calculated from the microphone input.
 Example: "noiseLevel": 65 // Range: 0-100
 
-Output Formats
+**Output Formats**
 
 Volume Adjustment:
 Adjusted volume level sent to the user’s headphones.
 Example: "adjustedVolume": 75 // Range: 0-100
 
+API Responses:
+YouTube/Spotify API responses for playback control.
+Example:
+{
+  "status": "success",
+  "action": "play",
+  "track": "Song Name",
+  "volume": 80
+}
 
-**b) Supporting or Background Information:**
+**Cost Analysis:**
+- API usage costs (YouTube, Spotify): Variable based on usage.
+- Hosting Costs.
+
+## b) Supporting or Background Information:
+
+**Problem Statement:**
+- Users often struggle to manually adjust headphone volume in noisy environments, leading to discomfort or hearing damage.
+- The software aims to automate volume adjustment based on external noise levels, providing a seamless and personalized audio experience.
+**Technical Background:**
+- Web Audio API: Used for real-time audio processing.
+- MediaDevices API: Provides access to the microphone.
+- OAuth 2.0: Required for integrating YouTube and Spotify.
+- Decibel Calculation: Algorithms to convert raw audio data into decibel levels.
+
+## c) Description of Problems to Be Solved
+
+**Manual Volume Adjustment:**
+Users often forget or find it inconvenient to adjust volume levels in changing environments.
+**Hearing Protection:**
+Prolonged exposure to high volume levels can cause hearing damage. The software ensures safe listening levels.
+**Personalization:**
+Users have different sensitivity levels to noise and volume. The test initial calibration ensures a tailored experience.
+**Integration with Streaming Services:**
+Users want seamless control over their music playback without switching between apps.
+
+## d) Special Packaging Instructions
+
+**Security Requirements:**
+- Encrypt sensitive data (e.g., OAuth tokens, user credentials) using AES-256.
+Use HTTPS for all API communications.
+- Implement secure authentication (e.g., JWT with expiration).
+**Initial Loading:**
+- Include a loading screen while the app connects to YouTube/Spotify APIs.
