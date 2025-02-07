@@ -5,7 +5,7 @@
 2. What will you do this week?
 3. Is there any obstacle?
 
-**Alejandro Garcés:**
+**Alejandro Garcés Ramírez:**
 
 **1. Last week:** My teammates and I defined an idea I had been contemplating for some time. We chose a name for the project and began gathering supporting evidence.
 
@@ -38,3 +38,11 @@ Jean Carlo Londoño:
 2. This week: This week, I completed the domain model and uploaded it to the wiki, fulfilling my part of the work. Additionally, I met with my teammates to discuss the weekly meeting and reflect on how we are progressing.
 
 3. Obstacle: The main obstacle I see so far is that we started off on the wrong foot since we were not careful with the delivery dates. However, we hope to improve.
+
+**Alejandro Garcés Ramírez:**
+
+1. Last week: I read the document that explained how to prioritize requirements using the requirements specification template.
+
+2. This week: I used the new template to categorize the requirements we defined as a team last week.
+
+3. Obstacle: Not understanding the delivery dates.
