@@ -46,3 +46,11 @@
 **2. This week:** I used the new template to categorize the requirements we defined as a team last week.
 
 **3. Obstacle:** Not understanding the delivery dates.
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:** We organized ourselves to create the wiki and how we were going to update it as we progressed in the project, and we briefly outlined 20 requirements that would later be passed on to the template.
+
+**2. This week:** We split up on how to update the deliverable_1, in my case; I added information on the references and other aspects of the release and integrated it into the wiki
+
+**3. Obstacle:** The work was continuously complicated due to a lack of order when setting up the advances.
