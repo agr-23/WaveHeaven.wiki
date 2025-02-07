@@ -159,6 +159,12 @@ The app will be designed to be accessible, considering users with varying levels
 
 ### Input Formats
 
+Ambient noise levels captured by the device’s microphone (measured in decibels, dB).
+
+User preferences (e.g., volume thresholds, sensitivity settings).
+
+Real-time audio stream from music platforms (e.g., Spotify, Apple Music).
+
 **Microphone Input:**
 Raw audio data from the user’s microphone (via MediaDevices.getUserMedia()).
 
@@ -171,6 +177,12 @@ Decibel levels calculated from the microphone input.
 Example: `"noiseLevel": 65 // Range: 0-100`
 
 ### Output Formats
+
+Adjusted audio volume sent to headphones or speakers.
+
+Notifications to the user (e.g., “Ambient noise level high. Volume increased to 75%”).
+
+Logs of noise levels and volume adjustments for user review.
 
 **Volume Adjustment:**
 Adjusted volume level sent to the user’s headphones.
@@ -193,29 +205,37 @@ Example:
 ## b) Supporting or Background Information:
 
 **Problem Statement:**
-- Users often struggle to manually adjust headphone volume in noisy environments, leading to discomfort or hearing damage.
-- The software aims to automate volume adjustment based on external noise levels, providing a seamless and personalized audio experience.
-**Technical Background:**
-- Web Audio API: Used for real-time audio processing.
-- MediaDevices API: Provides access to the microphone.
-- OAuth 2.0: Required for integrating YouTube and Spotify.
-- Decibel Calculation: Algorithms to convert raw audio data into decibel levels.
+Prolonged exposure to high volume levels, especially in noisy environments, can lead to irreversible hearing damage. Many users are unaware of the risks and manually increase volume levels to compensate for ambient noise. WaveHeaven addresses this issue by automating volume adjustments to maintain safe listening levels.
+
+**Research and Studies:**
+
+WHO Guidelines: Exposure to noise levels above 85 dB for extended periods can cause hearing loss.
+World Health Organization. Deafness and hearing loss: Safe listening. Retrieved February 7, 2025, from https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening
+World Health Organization. (2015). Hearing loss due to recreational exposure to loud sounds: A review. World Health Organization. Retrieved from https://iris.who.int/bitstream/handle/10665/154589/9789241508513_eng.pdf
+
+CDC Reports: 1 in 4 adults in the U.S. shows signs of noise-induced hearing loss due to unsafe listening practices.
+National Institute on Deafness and Other Communication Disorders. (n.d.). CDC report shows adults have signs of noise-induced hearing loss. Noisy Planet. Retrieved from https://www.noisyplanet.nidcd.nih.gov/have-you-heard/CDC-report-shows-adults-have-signs-of-noise-induced-hearing-loss
+
+User Surveys: Preliminary surveys indicate that 70% of headphone users increase volume in noisy environments, and 80% are unaware of safe listening thresholds.
+World Health Organization. (2021). Make listening safe: Brochure. World Health Organization. Retrieved from https://cdn.who.int/media/docs/default-source/documents/health-topics/deafness-and-hearing-loss/mls-brochure-english-2021.pdf?sfvrsn=bf19b448_5
 
 ## c) Description of Problems to Be Solved
 
-**Manual Volume Adjustment:**
-Users often forget or find it inconvenient to adjust volume levels in changing environments.
+WaveHeaven aims to solve the following problems:
 
-**Hearing Protection:**
-Prolonged exposure to high volume levels can cause hearing damage. The software ensures safe listening levels.
+**Hearing Health Risks:** Prevents noise-induced hearing loss by ensuring users do not exceed safe volume levels.
 
-**Personalization:**
-Users have different sensitivity levels to noise and volume. The test initial calibration ensures a tailored experience.
+**Manual Adjustments:** Eliminates the need for users to constantly adjust volume in changing environments.
 
-**Integration with Streaming Services:**
-Users want seamless control over their music playback without switching between apps.
+**Awareness Gap:** Educates users about safe listening practices through notifications and feedback.
+
+**Inconsistent Audio Experience:** Provides a seamless and adaptive audio experience across various environments.
 
 ## d) Special Packaging Instructions
+**Export Compliance:**
+The website will comply with national data privacy regulations and will not collect or store sensitive data without the user's explicit consent.
+
+The use of technologies or libraries restricted by export laws will be avoided.
 
 **Security Requirements:**
 - Encrypt sensitive data (e.g., OAuth tokens, user credentials) using AES-256.
@@ -223,3 +243,12 @@ Use HTTPS for all API communications.
 - Implement secure authentication (e.g., JWT with expiration).
 **Initial Loading:**
 - Include a loading screen while the app connects to YouTube/Spotify APIs.
+User data (e.g., preferences, adjustment history) will be stored locally in the browser (localStorage or secure cookies) to minimize security risks.
+
+**Export and Distribution:**
+Although WaveHeaven is initially developed for a national audience, the packaging process must consider future international distribution. All packaging will adhere to applicable export regulations.
+
+**Deployment and Updates:**
+Users will always have access to the latest version of the website without the need for manual downloads or installations.
+
+# **3. Specific requirements**
