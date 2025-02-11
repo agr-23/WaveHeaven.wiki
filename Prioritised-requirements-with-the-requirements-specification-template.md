@@ -35,11 +35,11 @@
 
 - **Test:** Generate and verify the accuracy of reports for various volume exposures.  
 
-### Requirement 8: Login  
-- **IF** a new user accesses the system, **THEN** the system **SHALL PROVIDE** a secure login mechanism **TO** verify the user's identity.  
+### Requirement 8: Balance control  
+- The system **SHALL PROVIDE** a balance control **TO** adjust the audio output between the left and right channels.  
 
-- **Test:** Attempt to log in with various credentials and validate the security features.  
-
+- **Test:** Verify that adjusting the balance slider correctly shifts the sound between the left and right speakers or headphones.  
+ 
 ### Requirement 9: Periodic hearing test  
 - The system **SHALL PROVIDE** the user **WITH THE ABILITY TO** conduct periodic hearing tests and adjust sound settings accordingly.  
 
