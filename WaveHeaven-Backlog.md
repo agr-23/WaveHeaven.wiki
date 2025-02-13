@@ -1,6 +1,7 @@
 # Product Backlog
 
 ## Epic 1: Automatic Volume Adjustment Based on Ambient Noise
+
 ### User Story 1: Microphone Access
 **As a** user, **I want** to enable or disable microphone access, **to** have control over the privacy and functionality of the app.
 
@@ -9,6 +10,7 @@
 
 ### User Story 3: Gradual Volume Adjustment
 **As a** user, **I want** the volume to be gradually adjusted, **to** avoid abrupt changes in playback.
+
 
 ## Epic 2: Personalizing the Audio Experience
 ### User Story 4: Manual Adaptation by Category
@@ -20,6 +22,7 @@
 ### User Story 6: Balance Control
 **As a** user, I **want** to adjust the audio balance between the left and right channels, **to** customize the listening experience.
 
+
 ## Epic 3: Hearing Health and Safety
 ### User Story 7: Hearing Risk Notifications
 **As a** user, I **want** to receive alerts if I am exposed to high volume for a long time, **to** protect my hearing health.
@@ -30,6 +33,7 @@
 ### User Story 9: Periodic Hearing Tests
 **As a** user, I **want** to perform periodic hearing tests, **to** adjust the sound to my needs.
 
+
 ## Epic 4: Integration and Connectivity
 ### User Story 10: Wired and Wireless Headphones Support
 **As a** user, I **want** the app to work seamlessly with headphones of any kind, **to** avoid connectivity issues.
@@ -39,6 +43,7 @@
 
 ### User Story 12: Syncing with External Sound Systems
 **As a** user, I **want** to connect the app with external sound systems, **to** enhance the audio experience.
+
 
 ## Epic 5: Special Audio Modes
 ### User Story 13: Generating Statistics
@@ -52,6 +57,7 @@
 
 ### User Story 16: Browser Extension
 **As a** user, I **want** a browser extension, **to** improve the audio experience on the web.
+
 
 ## Epic 6: Smart Control and Automation
 ### User Story 17: Support for External Sound Systems
