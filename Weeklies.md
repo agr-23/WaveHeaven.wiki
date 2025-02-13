@@ -54,3 +54,13 @@
 **2. This week:** We split up on how to update the deliverable_1, in my case; I added information on the references and other aspects of the release and integrated it into the wiki
 
 **3. Obstacle:** The work was continuously complicated due to a lack of order when setting up the advances.
+
+## Weekly 3 - 12/02/2025
+
+**Jean Carlo Londoño:**
+
+**1. Last week:** Last week, My team and I made great progress on deliverable 1, I was looking for better ways to divide up tasks to avoid delays in deliveries again.
+
+**2. This week:** This week, my team and I decided that I would be in charge of giving the elevator pitch to support the deliverable, additionally I was tasked with editing the video of deliverable #1
+
+**3. Obstacle:** I don't see much progress in the development of the website, but we still have time to catch up.
