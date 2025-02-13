@@ -23,7 +23,7 @@
 ### Requirement 5: Hearing risk notifications  
 - **IF** the user **IS** exposed **TO** high volume levels **FOR** more than 10 minutes, **THEN** the system **SHALL PROVIDE** hearing risk notifications **TO** alert the user **IF AND ONLY IF** the exposure exceeds 85 dB.  
 
-- **Validation criteria:** Simulate audio exposure at 90 dB for 15 minutes and verify that the system generates a notification warning the user of hearing risks.  
+- **Test:** Simulate audio exposure at 90 dB for 15 minutes and verify that the system generates a notification warning the user of hearing risks.  
 
 ### Requirement 6: Volume adjustment should be gradual  
 - **IF** the volume is adjusted automatically, **THEN** the system **SHALL** ensure the volume changes are gradual **TO** avoid sudden transitions.  
