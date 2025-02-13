@@ -26,5 +26,9 @@ iii. [weekly 3: 2025-02-12](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#w
 
 **Weekly 3:**
 1. [Elevator Pitch](https://github.com/AGR-23/WaveHeaven/wiki/Elevator-Pitch)
+
 2. [WaveHeaven Backlog](https://github.com/AGR-23/WaveHeaven/wiki/WaveHeaven-Backlog)
+
+3. [High Level Design](https://github.com/AGR-23/WaveHeaven/wiki/High%E2%80%90level-design)
+
 ****
