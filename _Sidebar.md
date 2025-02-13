@@ -21,4 +21,7 @@ ii. [Weekly 2: 2025-02-06](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#we
 1. [Domain Model](https://github.com/user-attachments/assets/e083aa18-2edf-4981-be99-3fab63d9b499)
 
 2. [Prioritised requirements with the requirements specification template](https://github.com/AGR-23/WaveHeaven/wiki/Prioritised-requirements-with-the-requirements-specification-template)
+
+**Weekly 3:**
 ****
+1. [Elevator Pitch](https://github.com/AGR-23/WaveHeaven/wiki/Elevator-Pitch)
