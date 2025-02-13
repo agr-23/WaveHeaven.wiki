@@ -252,3 +252,165 @@ Although WaveHeaven is initially developed for a national audience, the packagin
 Users will always have access to the latest version of the website without the need for manual downloads or installations.
 
 # **3. Specific requirements**
+
+## 3.1 External Interfaces
+
+### EI01: Audio Input Interface
+- **Name of item:** Audio Input Interface  
+- **Description of purpose:** Allows users to capture audio from microphones or external sources.  
+- **Source of input:** User's microphone or external audio devices.  
+- **Valid range, accuracy, and/or tolerance:** 44.1 kHz - 192 kHz sample rate, 16-bit - 32-bit depth.  
+- **Units of measure:** kHz (sample rate), bit depth.  
+- **Timing:** Real-time processing.  
+- **Relationships to other inputs/outputs:** Directly affects audio processing and enhancement.  
+- **Screen formats/organization:** N/A  
+- **Window formats/organization:** N/A  
+- **Data formats:** WAV, MP3, FLAC, AAC.  
+- **Command formats:** API calls or GUI selection.  
+- **End messages:** Confirmation of input detection.  
+
+### EI02: Audio Output Interface
+- **Name of item:** Audio Output Interface  
+- **Description of purpose:** Delivers enhanced audio to the user’s output device.  
+- **Destination of output:** Speakers, headphones, external audio devices.  
+- **Valid range, accuracy, and/or tolerance:** 44.1 kHz - 192 kHz sample rate, 16-bit - 32-bit depth.  
+- **Units of measure:** kHz, bit depth.  
+- **Timing:** Real-time processing.  
+- **Relationships to other inputs/outputs:** Dependent on input interface and processing module.  
+- **Screen formats/organization:** N/A  
+- **Window formats/organization:** N/A  
+- **Data formats:** WAV, MP3, FLAC, AAC.  
+- **Command formats:** API calls or GUI selection.  
+- **End messages:** Confirmation of audio playback.  
+
+## 3.2 Functions
+
+### Functional Requirements
+
+- **FR01: Audio Enhancement**  
+  *The system SHALL provide real-time audio enhancement by reducing noise and improving clarity.*  
+
+- **FR02: Equalizer Adjustment**  
+  *The system SHALL allow users to adjust audio frequencies through a customizable equalizer.*  
+
+- **FR03: Volume Normalization**  
+  *The system SHALL normalize volume levels to prevent abrupt changes.*  
+
+- **FR04: Sound Profiles**  
+  *The system SHALL offer predefined and user-configurable sound profiles.*  
+
+- **FR05: Hearing Test Integration**  
+  *The system SHALL include a periodic hearing test to tailor sound optimization.*  
+
+- **FR06: Dynamic Range Compression**  
+  *The system SHALL apply dynamic range compression for better clarity at low volumes.*  
+
+- **FR07: Custom Audio Effects**  
+  *The system SHALL allow users to apply custom audio effects, such as reverb and echo.*  
+
+- **FR08: Multi-Channel Audio Routing**  
+  *The system SHALL support dynamic routing of multiple audio channels for flexible processing.*  
+
+- **FR09: Background Noise Cancellation**  
+  *The system SHALL offer background noise cancellation for improved speech clarity.*  
+
+- **FR10: 3D Spatial Audio**  
+  *The system SHALL simulate 3D spatial audio for immersive experiences.*  
+
+- **FR11: Bluetooth Device Support**  
+  *The system SHALL be compatible with Bluetooth audio devices.*  
+
+- **FR12: Audio Clip Export**  
+  *The system SHALL allow users to export audio clips in various formats for later use.*  
+
+- **FR13: Browser Extension**  
+  *The system SHALL provide a browser extension for enhancing web-based audio.*  
+
+- **FR14: Automatic Gain Control**  
+  *The system SHALL automatically adjust gain based on ambient noise levels.*  
+
+- **FR15: User Profiles**  
+  *The system SHALL support multiple user profiles with distinct audio preferences.*  
+
+- **FR16: Audio Format Conversion**  
+  *The system SHALL support conversion between common audio formats.*  
+
+- **FR17: Report Generation**  
+  *The system SHALL generate reports on volume exposure and audio settings usage.*  
+
+- **FR18: Accessibility Features**  
+  *The system SHALL provide accessibility options, including subtitles and text-to-speech.*  
+
+- **FR19: Local and Cloud Backup**  
+  *The system SHALL allow users to back up and restore audio settings locally and in the cloud.*  
+
+- **FR20: Custom Alerts**  
+  *The system SHALL provide custom alerts for hearing safety warnings.*  
+
+## 3.3 Usability Requirements
+
+- **UR01: Intuitive Interface**  
+  *The system SHALL have a user-friendly interface that requires minimal learning effort.*  
+
+- **UR02: Multi-Language Support**  
+  *The system SHALL support at least five different languages.*  
+
+- **UR03: Customizable UI**  
+  *The system SHALL allow users to customize the interface layout and themes.*  
+
+- **UR04: One-Tap Presets**  
+  *The system SHALL provide one-tap audio preset selection.*  
+
+- **UR05: Adaptive Accessibility Features**  
+  *The system SHALL provide adaptive accessibility options, including customizable shortcuts and assistive input methods.*  
+
+## 3.4 Performance Requirements
+
+- **PR01: Real-Time Processing**  
+  *The system SHALL process audio with a latency of less than 20 ms.*  
+
+- **PR02: Multi-User Access**  
+  *The system SHALL allow multiple users to access the system simultaneously without performance degradation.*  
+
+- **PR03: Profile Storage Capacity**  
+  *The system SHALL support storing at least 100 user-configurable audio profiles.*  
+
+- **PR04: CPU Usage**  
+  *The system SHALL consume no more than 10% of CPU resources in standard operation.*  
+
+- **PR05: Network Bandwidth**  
+  *The system SHALL operate with a bandwidth consumption of less than 100 kbps in cloud mode.*  
+
+## 3.5 Logical Database Requirements
+
+- **LDR01: User Preferences**  
+  *The system SHALL store user audio preferences persistently.*  
+
+- **LDR02: Hearing Test Data**  
+  *The system SHALL store historical hearing test results for analysis.*  
+
+- **LDR03: Audio Profile Management**  
+  *The system SHALL allow users to create, update, and delete audio profiles.*  
+
+- **LDR04: Usage Logs**  
+  *The system SHALL log audio enhancement usage and volume levels.*  
+
+- **LDR05: Cloud Synchronization**  
+  *The system SHALL synchronize user settings with cloud storage.*  
+
+## 3.6 Design Constraints
+
+### **DC01: Compliance with Audio Standards**  
+*The system SHALL comply with IEEE 269 and ITU-T P.862 standards.*  
+
+### **DC02: Browser Compatibility**  
+*The system SHALL be compatible with major web browsers, including Chrome, Firefox, Edge, and Safari.*  
+
+### **DC03: Responsive Design**  
+*The system SHALL be optimized for both desktop and mobile web experiences, ensuring usability on various screen sizes.*  
+
+### **DC04: Basic Data Protection**  
+*The system SHALL implement HTTPS encryption for all transmitted user data and store sensitive information securely.*  
+
+### **DC05: Open API Standard**  
+*The system SHALL provide an open API for third-party integrations.*  
