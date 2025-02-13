@@ -1,7 +1,7 @@
 # Prioritised requirements with the requirements specification template
 
 ### Requirement 1: Microphone access  
-- **IF** the system is allowed to access the microphone, **THEN** the system **SHALL PROVIDE** the user **WITH THE ABILITY TO** enable or disable the microphone manually.  
+- **IF** the system is allowed to access the microphone, **THEN** the system **SHALL PROVIDE** the user **THE ABILITY TO** enable or disable the microphone manually.  
 
 - **Test:** Verify if the user can enable/disable microphone access from the system settings.  
 
