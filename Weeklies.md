@@ -64,3 +64,11 @@
 **2. This week:** This week, my team and I decided that I would be in charge of giving the elevator pitch to support the deliverable, additionally I was tasked with editing the video of deliverable #1
 
 **3. Obstacle:** I don't see much progress in the development of the website, but we still have time to catch up.
+
+**Alejandro Garcés Ramírez:**
+
+**1. Last week:** I searched for information about how to make a backlog.
+
+**2. This week:** I made the backlog for our project.
+
+**3. Obstacle:** I thought there was a template for the backlog in the documents the teacher gave us but there wasn't.
