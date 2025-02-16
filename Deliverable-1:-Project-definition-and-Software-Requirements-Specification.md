@@ -250,6 +250,7 @@ Although WaveHeaven is initially developed for a national audience, the packagin
 
 **Deployment and Updates:**
 Users will always have access to the latest version of the website without the need for manual downloads or installations.
+****
 
 # **3. Specific requirements**
 
@@ -413,4 +414,12 @@ Users will always have access to the latest version of the website without the n
 *The system SHALL implement HTTPS encryption for all transmitted user data and store sensitive information securely.*  
 
 ### **DC05: Open API Standard**  
-*The system SHALL provide an open API for third-party integrations.*  
+*The system SHALL provide an open API for third-party integrations.* 
+**** 
+
+# **4. Video**
+[WaveHeaven - Video](https://youtu.be/DB3Xbjkd4rw)
+****
+
+# **5. Project management**
+[Github Repository](https://github.com/AGR-23/WaveHeaven/wiki)
