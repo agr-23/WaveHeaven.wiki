@@ -72,3 +72,11 @@
 **2. This week:** I made the backlog for our project.
 
 **3. Obstacle:** I thought there was a template for the backlog in the documents the teacher gave us but there wasn't.
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:** I added information about the references to guide us and have a better idea of ​​the technologies we are going to use and the current context.
+
+**2. This week:** This week I made what would be an initial image for the high-level model, making sure it fits the project by discussing it with the rest of the team.
+
+**3. Obstacle:** I wasn't quite sure how a high-level diagram should be made with a project like ours, considering there were many different ways to do it.
