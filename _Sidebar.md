@@ -29,7 +29,7 @@ i. [Retrospective 1](https://github.com/AGR-23/WaveHeaven/wiki/Restrospectives)
 **Weekly 3:**
 1. [Elevator Pitch](https://github.com/AGR-23/WaveHeaven/wiki/Elevator-Pitch)
 
-2. [WaveHeaven Backlog](https://github.com/AGR-23/WaveHeaven/wiki/WaveHeaven-Backlog)
+2. [WaveHeaven Backlog](https://github.com/AGR-23/WaveHeaven/issues)
 
 3. [High Level Design](https://github.com/AGR-23/WaveHeaven/wiki/High%E2%80%90level-design)
 
