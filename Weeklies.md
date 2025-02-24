@@ -80,3 +80,29 @@
 **2. This week:** This week I made what would be an initial image for the high-level model, making sure it fits the project by discussing it with the rest of the team.
 
 **3. Obstacle:** I wasn't quite sure how a high-level diagram should be made with a project like ours, considering there were many different ways to do it.
+
+## Weekly 4 - 20/02/2025
+
+**Alejandro Garcés Ramírez:**
+
+**1. Last week:** I searched for websites with similar functions, trying to find a base to work on.  
+
+**2. This week:** I developed the core functions of the project.  
+
+**3. Obstacle:** I had to learn JavaScript because some functionalities couldn't be implemented using Python.
+
+**Jean Carlo Londoño:**
+
+**1. Last week:**
+
+**2. This week:**
+
+**3. Obstacle:**
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:**
+
+**2. This week:**
+
+**3. Obstacle:**
