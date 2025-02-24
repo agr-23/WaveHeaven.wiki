@@ -29,7 +29,7 @@
 
 **3. Obstacle:** The issue I encountered was some delays when it came to submitting my part of the work.
 
-## Weekly 2 - 05/02/2025
+## Weekly 2 - 06/02/2025
 
 **Jean Carlo Londoño:**
 
@@ -55,7 +55,7 @@
 
 **3. Obstacle:** The work was continuously complicated due to a lack of order when setting up the advances.
 
-## Weekly 3 - 12/02/2025
+## Weekly 3 - 13/02/2025
 
 **Jean Carlo Londoño:**
 
@@ -101,8 +101,34 @@
 
 **Emanuel Gonzalez Quintero:**
 
-**1. Last week:** We talk about what we should do for the next week and we divide the task having in mind our strengths
+**1. Last week:** We talk about what we should do for the next week and we divide the task having in mind our strengths.
 
-**2. This week:** I did the notification pop-up of the web site when the volumen of external noise is above of 85 dB
+**2. This week:** I did the notification pop-up of the web site when the volumen of external noise is above of 85 dB.
 
-**3. Obstacle:** It was hard to find a way to do the changes in time on the page
+**3. Obstacle:** It was hard to find a way to do the changes in time on the page.
+
+## Weekly 5 - 27/02/2025
+
+**Alejandro Garcés Ramírez:**
+
+**1. Last week:**   
+
+**2. This week:**  
+
+**3. Obstacle:** 
+
+**Jean Carlo Londoño:**
+
+**1. Last week:**
+
+**2. This week:**
+
+**3. Obstacle:**
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:** 
+
+**2. This week:** 
+
+**3. Obstacle:** 
