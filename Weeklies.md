@@ -93,11 +93,11 @@
 
 **Jean Carlo Londoño:**
 
-**1. Last week:**
+**1. Last week:**  I presented a brief draft of the pitch, but there are some aspects I need to improve.
+ 
+**2. This week:** I worked on implementing manual categorization in our web application.
 
-**2. This week:**
-
-**3. Obstacle:**
+**3. Obstacle:** Next week looks challenging in terms of academic workload, so I will need to manage my time carefully.
 
 **Emanuel Gonzalez Quintero:**
 
@@ -119,11 +119,11 @@
 
 **Jean Carlo Londoño:**
 
-**1. Last week:**
+**1. Last week:** My team and I presented the development of our first sprint. I was very happy because the professor liked my pitch.
 
-**2. This week:**
+**2. This week:** My team and I are working on the general planning. Alejandro assigned me some tasks, and I will complete them during the sprint development.
 
-**3. Obstacle:**
+**3. Obstacle:** This week is packed with midterm exams, so I have very little time to dedicate to development.
 
 **Emanuel Gonzalez Quintero:**
 
