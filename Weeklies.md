@@ -111,11 +111,11 @@
 
 **Alejandro Garcés Ramírez:**
 
-**1. Last week:**   
+**1. Last week:** My teammates and i present the sprint 1.
 
-**2. This week:**  
+**2. This week:** I assigned some task for the second sprint.
 
-**3. Obstacle:** 
+**3. Obstacle:** I was very busy for exams.
 
 **Jean Carlo Londoño:**
 
