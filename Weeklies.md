@@ -127,8 +127,8 @@
 
 **Emanuel Gonzalez Quintero:**
 
-**1. Last week:** 
+**1. Last week:** We developed and finished the first sprint with the most important functions
 
-**2. This week:** 
+**2. This week:** We made the planning of how we should distribute other important requirements for this sprint
 
-**3. Obstacle:** 
+**3. Obstacle:** There have been other strenuous activities for the team members and therefore there has not been much room for development.
