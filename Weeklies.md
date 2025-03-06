@@ -132,3 +132,29 @@
 **2. This week:** We made the planning of how we should distribute other important requirements for this sprint
 
 **3. Obstacle:** There have been other strenuous activities for the team members and therefore there has not been much room for development.
+
+## Weekly 6 - 05/03/2025
+
+**Alejandro Garcés Ramírez:**
+
+**1. Last week:** 
+
+**2. This week:** 
+
+**3. Obstacle:** 
+
+**Jean Carlo Londoño:**
+
+**1. Last week:** I was busy with a lot of tests and the teacher assigned us workshop #2
+
+**2. This week:** I completed workshop #2 and started planning how to distribute tasks with the team.
+
+**3. Obstacle:** We currently need to move forward on projects from other courses so we cannot focus 100% on Wave Heaven.
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:** 
+
+**2. This week:** 
+
+**3. Obstacle:** 
