@@ -40,6 +40,7 @@ i. [Retrospective 1](https://github.com/AGR-23/WaveHeaven/wiki/Restrospectives)
 3. [High Level Design](https://github.com/AGR-23/WaveHeaven/wiki/High%E2%80%90level-design)
 
 **Weekly 7:**
+1. [Data model](https://github.com/AGR-23/WaveHeaven/wiki/Data-model)
 
 3. [DEMO deployment model](https://github.com/user-attachments/assets/2b2a2afc-0a6c-4436-b83e-abccbe1f81c7)
 
