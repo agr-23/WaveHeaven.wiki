@@ -133,7 +133,7 @@
 
 **3. Obstacle:** There have been other strenuous activities for the team members and therefore there has not been much room for development.
 
-## Weekly 6 - 05/03/2025
+## Weekly 6 - 06/03/2025
 
 **Alejandro Garcés Ramírez:**
 
