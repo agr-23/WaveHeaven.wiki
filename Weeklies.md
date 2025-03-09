@@ -153,8 +153,8 @@
 
 **Emanuel Gonzalez Quintero:**
 
-**1. Last week:** 
+**1. Last week:** We prepared to be able to style and display some statistics with Django.
 
-**2. This week:** 
+**2. This week:** I initially built the component diagram for the development of this sprint.
 
-**3. Obstacle:** 
+**3. Obstacle:** External activities, but there was a good pace of work.
