@@ -137,11 +137,11 @@
 
 **Alejandro Garcés Ramírez:**
 
-**1. Last week:** 
+**1. Last week:** I completed the second workshop.
 
-**2. This week:** 
+**2. This week:** I distributed the tasks for the next sprint among my teammates.
 
-**3. Obstacle:** 
+**3. Obstacle:** I've been busy with other courses.
 
 **Jean Carlo Londoño:**
 
