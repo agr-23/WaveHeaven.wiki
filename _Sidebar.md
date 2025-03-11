@@ -4,17 +4,17 @@
 
 # **Reports**
 #### 1. Weekly meetings
-i. [Weekly 1: 2025‐01‐30](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-1---30012025)
+i. [Week 1: 2025‐01‐30](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-1---30012025)
 
-ii. [Weekly 2: 2025-02-06](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-2---05022025)
+ii. [Week 2: 2025-02-06](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-2---05022025)
 
-iii. [weekly 3: 2025-02-12](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-3---12022025)
+iii. [week 3: 2025-02-12](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-3---12022025)
 
-iv. [weekly 4: 2025-02-20](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-4---20022025)
+iv. [week 4: 2025-02-20](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-4---20022025)
 
-v. [weekly 5: 2025-02-27](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-5---27022025)
+v. [week 5: 2025-02-27](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-5---27022025)
 
-vi. [Weekly 6: 2025-03-05](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-6---05032025)
+vi. [Week 6: 2025-03-05](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-6---05032025)
 
 #### 2. Retrospective
 
