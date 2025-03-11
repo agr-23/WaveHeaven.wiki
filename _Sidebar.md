@@ -23,23 +23,23 @@ i. [Retrospective 1](https://github.com/AGR-23/WaveHeaven/wiki/Restrospectives)
 
 # **Activities**
 
-**Weekly 1:**
+**Week 1:**
 1. [Product Vision Board](https://github.com/user-attachments/assets/a9de1835-b7e9-4255-b2fd-b373d8aaf7af)
 2. [Requirements prioritization](https://github.com/AGR-23/WaveHeaven/wiki/Requirements)
 
-**Weekly 2:**
+**Week 2:**
 1. [Domain Model](https://github.com/user-attachments/assets/e083aa18-2edf-4981-be99-3fab63d9b499)
 
 2. [Prioritised requirements with the requirements specification template](https://github.com/AGR-23/WaveHeaven/wiki/Prioritised-requirements-with-the-requirements-specification-template)
 
-**Weekly 3:**
+**Week 3:**
 1. [Elevator Pitch](https://github.com/AGR-23/WaveHeaven/wiki/Elevator-Pitch)
 
 2. [WaveHeaven Backlog](https://github.com/AGR-23/WaveHeaven/issues)
 
 3. [High Level Design](https://github.com/AGR-23/WaveHeaven/wiki/High%E2%80%90level-design)
 
-**Weekly 7:**
+**Week 7:**
 1. [Data model](https://github.com/AGR-23/WaveHeaven/wiki/Data-model)
 
 2. [Components Model](https://lucid.app/lucidchart/4a887a1e-b548-4f8e-86ef-5e830a4b779d/edit?viewport_loc=-1871%2C-875%2C2466%2C1118%2C0_0&invitationId=inv_1f88b3c7-8ebe-4408-a02d-e7f64a76d5c3)
