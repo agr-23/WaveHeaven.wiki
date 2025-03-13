@@ -171,11 +171,11 @@
 
 **Jean Carlo Londoño:**
 
-**1. Last week:** 
+**1. Last week:** I demoed the deployment model and distributed tasks among my colleagues.
 
-**2. This week:** 
+**2. This week:** I developed the deployment model in draw.io following the advice of the dear teacher
 
-**3. Obstacle:** 
+**3. Obstacle:** Due to other courses we are a little behind on WaveHeaven assignments but the idea is to put more into it from now on.
 
 **Emanuel Gonzalez Quintero:**
 
