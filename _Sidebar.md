@@ -47,7 +47,7 @@ i. [Retrospective 1](https://github.com/AGR-23/WaveHeaven/wiki/Restrospectives)
 **Week 7:**
 1. [Data Model](https://github.com/user-attachments/assets/75259879-9fec-40b7-8d12-2dadc9818342)
 
-2. [Components Model](https://lucid.app/lucidchart/4a887a1e-b548-4f8e-86ef-5e830a4b779d/edit?viewport_loc=-1871%2C-875%2C2466%2C1118%2C0_0&invitationId=inv_1f88b3c7-8ebe-4408-a02d-e7f64a76d5c3)
+2. [Components Model](![image](https://github.com/user-attachments/assets/572dada8-9580-4743-8fcf-d40b961f03c8)
 
 3. [Deployment Model](https://github.com/user-attachments/assets/e87c4608-ea8f-40f7-9755-d51e74fed2e1)
 
