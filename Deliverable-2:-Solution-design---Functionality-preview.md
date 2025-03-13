@@ -6,6 +6,6 @@
 ## 1.2. Component Diagram
 
 ## 1.3. Data Model
-![](https://github-production-user-asset-6210df.s3.amazonaws.com/159192355/422447130-53fd0929-ee29-4bc4-a979-32f347c1977a.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20250313%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250313T163628Z&X-Amz-Expires=300&X-Amz-Signature=7d314c87719d782ffc8c4faa857a1ad00ca859047f15642e37ce98c54396494b&X-Amz-SignedHeaders=host)
+![](https://github-production-user-asset-6210df.s3.amazonaws.com/159192355/422448920-dff04139-4fc1-4f10-8dd9-8c0f3fb85adc.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20250313%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250313T164046Z&X-Amz-Expires=300&X-Amz-Signature=b2797eccb239fdfbecff94f6ce80ced6a201327664aff585ad1004e60d74a5d1&X-Amz-SignedHeaders=host)
 
 # 2. Mockups
