@@ -1,3 +1,4 @@
+
 # **Deliverables**
 1. [Deliverable 1: Project definition and Software Requirements Specification](https://github.com/AGR-23/WaveHeaven/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
 
@@ -44,7 +45,7 @@ i. [Retrospective 1](https://github.com/AGR-23/WaveHeaven/wiki/Restrospectives)
 3. [High Level Design](https://github.com/AGR-23/WaveHeaven/wiki/High%E2%80%90level-design)
 
 **Week 7:**
-1. [Data Model](https://github.com/AGR-23/WaveHeaven/wiki/Data-model)
+1. [Data Model](https://github.com/user-attachments/assets/75259879-9fec-40b7-8d12-2dadc9818342)
 
 2. [Components Model](https://lucid.app/lucidchart/4a887a1e-b548-4f8e-86ef-5e830a4b779d/edit?viewport_loc=-1871%2C-875%2C2466%2C1118%2C0_0&invitationId=inv_1f88b3c7-8ebe-4408-a02d-e7f64a76d5c3)
 
