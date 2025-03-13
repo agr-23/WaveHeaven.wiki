@@ -49,6 +49,7 @@ i. [Retrospective 1](https://github.com/AGR-23/WaveHeaven/wiki/Restrospectives)
 
 2. [Components Model](https://github.com/AGR-23/WaveHeaven/wiki/Component-Model)
 
-3. [Deployment Model](https://github.com/user-attachments/assets/e87c4608-ea8f-40f7-9755-d51e74fed2e1)
+3. [Deployment Model](https://github.com/user-attachments/assets/2fff363c-d60e-42d8-b674-c7aa224333f4)
+
 
 ****
