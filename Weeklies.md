@@ -163,11 +163,11 @@
 
 **Alejandro Garcés Ramírez:**
 
-**1. Last week:** 
+**1. Last week:** I made the data model.
 
-**2. This week:** 
+**2. This week:** I implement new functionalities for the project.
 
-**3. Obstacle:**
+**3. Obstacle:** I've been busy with other courses.
 
 **Jean Carlo Londoño:**
 
