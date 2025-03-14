@@ -179,8 +179,8 @@
 
 **Emanuel Gonzalez Quintero:**
 
-**1. Last week:** 
+**1. Last week:** I made a sketch of the component model.
 
-**2. This week:**
+**2. This week:** I finished the component model and added tips for hearing health.
 
-**3. Obstacle:** 
+**3. Obstacle:** We have been focused on other projects and deliveries of each one.
