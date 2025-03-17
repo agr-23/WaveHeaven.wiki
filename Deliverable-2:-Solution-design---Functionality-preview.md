@@ -1,7 +1,8 @@
 # 1. Architecture & Data
 
 ## 1.1. Deployment Diagram
-![Deployment Diagram - WaveHeaven drawio (3)](https://github.com/user-attachments/assets/d5b2a3fb-6db1-4aea-8803-61031442deff)
+![Deployment Diagram - WaveHeaven](https://github.com/user-attachments/assets/50bab7d7-b1be-420a-a0a8-cea6f2dce35c)
+
 
 
 ## 1.2. Component Diagram
