@@ -14,3 +14,18 @@ Additionally, we need to be more consistent with our delivery deadlines. Being t
 
 * We need to stop relying too much on flexible deadlines, as this has led to negative feedback from the professor during the sprint. Procrastinating on deliverables affects our progress and puts unnecessary pressure on the team.
 Additionally, we should shift our focus more towards the development of the web application rather than spending excessive time on documentation. While documentation is important, prioritizing coding and implementation will ensure that we make tangible progress on the product itself.
+****
+
+# Retrospective 2
+
+**What should we keep doing (best practices)?**
+
+* We must continue with the proper separation of tasks, that is, a period to complete all the documentation and another period (usually a week) to make progress on the code. Another aspect that should continue is mutual support among the team in distributing tasks. An example is that Alejo helped Jean with some of the web application's features.
+
+**What should we start doing (process improvements)?**
+
+* We should start holding in-person meetings—since we usually hold them virtually, and they aren't helping much. We should also start improving the separation between functions, since we often assign more than one rather complicated task to a team member.
+
+**What should we stop doing (process problems and bottlenecks)?**
+
+* Most of the team agrees that Emanuel isn't showing enough commitment and interest in the project's development. This is holding us back, as we're experiencing delays in code development and documentation issues. We'll improve this by meeting more frequently and discussing things more closely.
