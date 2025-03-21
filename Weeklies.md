@@ -184,3 +184,29 @@
 **2. This week:** I finished the component model and added tips for hearing health.
 
 **3. Obstacle:** We have been focused on other projects and deliveries of each one.
+
+## Weekly 8 - 20/03/2025
+
+**Alejandro Garcés Ramírez:**
+
+**1. Last week:**
+
+**2. This week:**
+
+**3. Obstacle:**
+
+**Jean Carlo Londoño:**
+
+**1. Last week:**
+
+**2. This week:** 
+
+**3. Obstacle:** 
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:** 
+
+**2. This week:** 
+
+**3. Obstacle:** 
