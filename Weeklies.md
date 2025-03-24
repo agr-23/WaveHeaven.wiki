@@ -189,24 +189,24 @@
 
 **Alejandro Garcés Ramírez:**
 
-**1. Last week:**
+**1. Last week:** I prepared the pitch well and carried out the assigned functions.
 
-**2. This week:**
+**2. This week:** I gave the pitch in front of the class and then presented the progress.
 
-**3. Obstacle:**
+**3. Obstacle:** I had a fight with one of my teammates, but everything can get better.
 
 **Jean Carlo Londoño:**
 
-**1. Last week:**
+**1. Last week:** I edited the video where my colleagues and I appeared, I tried to make it look as professional as possible
 
-**2. This week:** 
+**2. This week:** I presented, together with my colleagues, the progress of the project and the functions I developed.
 
-**3. Obstacle:** 
+**3. Obstacle:** Some misunderstandings with the team, but with good communication they can be resolved.
 
 **Emanuel Gonzalez Quintero:**
 
-**1. Last week:** 
+**1. Last week:** I finished developing the diagram that corresponded to me
 
-**2. This week:** 
+**2. This week:** I developed a feature of the project and presented it along with the backlog.
 
-**3. Obstacle:** 
+**3. Obstacle:** There were some problems because I didn't understand the dynamics with the team very well.
