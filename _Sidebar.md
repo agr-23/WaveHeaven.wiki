@@ -23,6 +23,8 @@ vii. [Weekly 7: 2025-03-12](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#w
 
 viii. [Weekly 8: 2025-03-20](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-8---20032025)
 
+ix. [Weekly 9: 2025-03-27](https://github.com/AGR-23/WaveHeaven/wiki/Weeklies#weekly-9---27032025)
+
 #### 2. Retrospective
 
 i. [Retrospective 1](https://github.com/AGR-23/WaveHeaven/wiki/Restrospectives)
