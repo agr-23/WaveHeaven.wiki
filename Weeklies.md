@@ -1,4 +1,3 @@
-# Sprint 1
 
 ## Weekly 1 - 30/01/2025
 1. What did you do last week?
@@ -210,3 +209,29 @@
 **2. This week:** I developed a feature of the project and presented it along with the backlog.
 
 **3. Obstacle:** There were some problems because I didn't understand the dynamics with the team very well.
+
+## Weekly 9 - 27/03/2025
+
+**Alejandro Garcés Ramírez:**
+
+**1. Last week:** 
+
+**2. This week:** 
+
+**3. Obstacle:** 
+
+**Jean Carlo Londoño:**
+
+**1. Last week:** My team and I presented the progress of the sprint and we feel very good about the result.
+
+**2. This week:** I assigned the requirements we'll be working on in the third sprint. I discussed their opinions on the task assignment with my colleagues.
+
+**3. Obstacle:** The time for midterms is approaching again, so we will have little time for development.
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:** 
+
+**2. This week:** 
+
+**3. Obstacle:**
