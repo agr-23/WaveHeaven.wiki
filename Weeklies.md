@@ -214,11 +214,11 @@
 
 **Alejandro Garcés Ramírez:**
 
-**1. Last week:** 
+**1. Last week:** I delivered the pitch presentation. While I felt it came across somewhat awkwardly, this experience has motivated me to improve my public speaking skills.
 
-**2. This week:** 
+**2. This week:** I've begun working on the third workshop and have made significant progress so far.
 
-**3. Obstacle:** 
+**3. Obstacle:** I arrived late to class, which I'll work to avoid in the future.
 
 **Jean Carlo Londoño:**
 
