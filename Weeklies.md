@@ -230,8 +230,8 @@
 
 **Emanuel Gonzalez Quintero:**
 
-**1. Last week:** 
+**1. Last week:** We present the progress of the sprint 2 project with good results.
 
-**2. This week:** 
+**2. This week:** I started developing workshop 3 to have more tools for our projects.
 
-**3. Obstacle:**
+**3. Obstacle:** There are other extracurricular tasks that are within the development range.
