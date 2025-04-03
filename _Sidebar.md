@@ -60,7 +60,7 @@ ii. [Retrospective 2](https://github.com/AGR-23/WaveHeaven/wiki/Restrospectives#
 
 **Week 11:**
 1. [Brand Design](https://github.com/AGR-23/WaveHeaven/wiki/BRAND-DESIGN)
-2. [User Experince] (https://github.com/AGR-23/WaveHeaven/wiki/User-experience-(UX))
+2. [User Experince](https://github.com/AGR-23/WaveHeaven/wiki/User-experience-(UX))
 
 
 ****
