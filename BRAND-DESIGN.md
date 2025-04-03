@@ -4,7 +4,7 @@
 
 # **MEANING OF COLORS**
 
-## 🎨 Color Palette and Meaning
+## Color Palette and Meaning
 
 ## Blue (#2878F0 - #4A90E2) → Trust, technology, and calmness
 
@@ -35,3 +35,6 @@ Adds a sophisticated touch and enhances the other colors.
 Used in some details to provide contrast and emphasize the design.
 
 Represents solidity and authority, essential for gaining users' trust.
+
+# **SLOGAN:**
+![image](https://github.com/user-attachments/assets/63c54961-e148-418e-a227-4afa3ff7e497)
