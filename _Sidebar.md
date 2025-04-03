@@ -59,7 +59,7 @@ ii. [Retrospective 2](https://github.com/AGR-23/WaveHeaven/wiki/Restrospectives#
 3. [Deployment Model](https://github.com/user-attachments/assets/f717f05a-853b-4c01-ace3-b977a619ce9e)
 
 **Week 11:**
-1. [BRAND DESIGN](https://github.com/AGR-23/WaveHeaven/wiki/BRAND-DESIGN)
+1. [Brand Design](https://github.com/AGR-23/WaveHeaven/wiki/BRAND-DESIGN)
 
 
 ****
