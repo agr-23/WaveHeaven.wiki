@@ -235,3 +235,29 @@
 **2. This week:** I started developing workshop 3 to have more tools for our projects.
 
 **3. Obstacle:** There are other extracurricular tasks that are within the development range.
+
+## Weekly 10 - 03/04/2025
+
+**Alejandro Garcés Ramírez:**
+
+**1. Last week:** 
+
+**2. This week:** 
+
+**3. Obstacle:** 
+
+**Jean Carlo Londoño:**
+
+**1. Last week:** I developed the planning and assignment of tasks with the team, and we finally ended up correcting details based on feedback from the incredible teacher.
+
+**2. This week:** I finished workshop #3 and my team and I also developed the brand images. I was in charge of uploading the logo of our project in large format.
+
+**3. Obstacle:** Next week will be very busy, full of midterms and project submissions, so there will be very little progress in WaveHeaven.
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:** 
+
+**2. This week:**
+
+**3. Obstacle:** 
