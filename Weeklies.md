@@ -256,8 +256,8 @@
 
 **Emanuel Gonzalez Quintero:**
 
-**1. Last week:** 
+**1. Last week:** I started workshop #3 and talked with the team about what things we should prioritize. 
 
-**2. This week:**
+**2. This week:** I finished workshop #3 also and looked for an appropriate meaning and colors for our project.
 
-**3. Obstacle:** 
+**3. Obstacle:** There is a lot of homework to be done next week in other areas.
