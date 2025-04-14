@@ -240,11 +240,12 @@
 
 **Alejandro Garcés Ramírez:**
 
-**1. Last week:** 
+**1. Last week:** I participated in the discussions for workshop #3 and helped refine the main ideas for the project structure. I also contributed to organizing the initial layout of our deliverables.
 
-**2. This week:** 
+**2. This week:** I helped finalize workshop #3 and provided input on the visual identity of our brand. I also assisted in reviewing the logo versions before submission.
 
-**3. Obstacle:** 
+**3. Obstacle:** Balancing responsibilities from other subjects and exams has reduced my available time to contribute more deeply this week.
+
 
 **Jean Carlo Londoño:**
 
