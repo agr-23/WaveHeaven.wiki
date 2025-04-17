@@ -262,3 +262,30 @@
 **2. This week:** I finished workshop #3 also and looked for an appropriate meaning and colors for our project.
 
 **3. Obstacle:** There is a lot of homework to be done next week in other areas.
+
+## Weekly 11 - 10/04/2025
+
+**Alejandro Garcés Ramírez:**
+
+**1. Last week:**
+
+**2. This week:**
+
+**3. Obstacle:**
+
+
+**Jean Carlo Londoño:**
+
+**1. Last week:**
+
+**2. This week:**
+
+**3. Obstacle:**
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:** We had an approximation of what colors to use for the project, among other aesthetic aspects, apart from starting to think more about the UX
+
+**2. This week:** There was greater recognition by the team about what should be taken into account for UX and we organized our tasks
+
+**3. Obstacle:** Due to the proximity of Easter, many other projects were pending just before it, making it difficult to work on this one.
