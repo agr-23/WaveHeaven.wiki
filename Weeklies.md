@@ -267,20 +267,20 @@
 
 **Alejandro Garcés Ramírez:**
 
-**1. Last week:**
+**1. Last week:** I finished developing workshop #3 and from now on I'm going to start throwing code
 
-**2. This week:**
+**2. This week:** I started making some sketches and drafts of what the project slogan will be like.
 
-**3. Obstacle:**
+**3. Obstacle:** I got sick so I couldn't attend class.
 
 
 **Jean Carlo Londoño:**
 
-**1. Last week:**
+**1. Last week:** We were busy with workshop #3 and defining what the slogan of our project would be.
 
-**2. This week:**
+**2. This week:** The teacher and her guest UI/UX expert made us realize that we had to improve a lot.
 
-**3. Obstacle:**
+**3. Obstacle:** This week is full of exams and assignments, so we won't be able to get any paperwork done this week.
 
 **Emanuel Gonzalez Quintero:**
 
