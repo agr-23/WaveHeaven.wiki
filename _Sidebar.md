@@ -3,6 +3,9 @@
 1. [Deliverable 1: Project definition and Software Requirements Specification](https://github.com/AGR-23/WaveHeaven/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
 
 2. [Deliverable 2: Solution design + Functionality preview](https://github.com/AGR-23/WaveHeaven/wiki/Deliverable-2:-Solution-design---Functionality-preview)
+
+3. [Deliverable 3: MVP](https://github.com/AGR-23/WaveHeaven/wiki/Deliverable-3:-MVP)
+
 ****
 
 # **Reports**
