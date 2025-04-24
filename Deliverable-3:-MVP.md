@@ -8,6 +8,11 @@
 **Finally, we have included the Spotify API and library, as it was a key component in the development of this sprint.**
 
 ## 1.2. Component Diagram
+![Diagrama de componentes](https://github.com/user-attachments/assets/6ba849cf-fbfd-4bda-a4f3-81b5176d82c6)
+### What changed in the diagram?
+**I removed obvious dependencies between the same components**
+**I added descriptions for each module**
+**I organized the parts of each module to make it as coherent as possible.**
 
 ## 1.3. Data Model
 ![aiplugin_9cb23b4a-93d0-493f-9ddb-3fd53f7907ac](https://github.com/user-attachments/assets/14f6c093-20a9-4e0e-bba1-b2ab7796ad56)
