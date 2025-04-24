@@ -55,6 +55,7 @@ Represents solidity and authority, essential for gaining users' trust.
 [WaveHeaven Repository.](https://github.com/AGR-23/WaveHeaven)
 
 # 4. Video
+[WaveHeaven - Sprint #3 Video](https://youtu.be/RmNw64RdAyg)
 
 # 5. Project management
 [WaveHeaven Wiki.](https://github.com/AGR-23/WaveHeaven/wiki)
