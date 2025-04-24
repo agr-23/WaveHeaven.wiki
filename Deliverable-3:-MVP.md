@@ -8,11 +8,11 @@
 **Finally, we have included the Spotify API and library, as it was a key component in the development of this sprint.**
 
 ## 1.2. Component Diagram
+
+## 1.3. Data Model
 ![aiplugin_9cb23b4a-93d0-493f-9ddb-3fd53f7907ac](https://github.com/user-attachments/assets/14f6c093-20a9-4e0e-bba1-b2ab7796ad56)
 ### What changed in the diagram?
 **I renamed the tables to be consistent with the code we have and our other diagrams made.**
-
-## 1.3. Data Model
 
 # 2. Corporate Image
 ![image](https://github.com/user-attachments/assets/63c54961-e148-418e-a227-4afa3ff7e497)
