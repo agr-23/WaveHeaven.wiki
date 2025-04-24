@@ -12,6 +12,41 @@
 ## 1.3. Data Model
 
 # 2. Corporate Image
+![image](https://github.com/user-attachments/assets/63c54961-e148-418e-a227-4afa3ff7e497)
+![EVIDENCIAS](https://github.com/user-attachments/assets/753bb7a1-9ea8-4ef5-8dfa-b88f65b586ec)
+![EVIDENCIAS2](https://github.com/user-attachments/assets/8fab6128-3abf-4a37-a3d3-f27d0817a3f1)
+## Color Palette and Meaning
+
+## Blue (#2878F0 - #4A90E2) → Trust, technology, and calmness
+
+Represents the reliability and innovation of WaveHeaven.
+
+Evokes a sense of calm and security, essential for a product that protects auditory health.
+
+Associated with technology and artificial intelligence.
+
+## Purple (#805DDB - #A86EFF) → Creativity, innovation, and well-being
+
+Adds a modern touch and highlights the product’s innovative aspect.
+
+Represents the connection between music and emotion.
+
+A color often linked to evolution and imagination, aligning with the idea of enhancing the listening experience.
+
+## White (#FFFFFF) → Clarity and simplicity
+
+Helps maintain a clean and minimalist design.
+
+Represents the product’s transparency and ease of use.
+
+Adds a sophisticated touch and enhances the other colors.
+
+## Black (#000000) → Elegance and professionalism
+
+Used in some details to provide contrast and emphasize the design.
+
+Represents solidity and authority, essential for gaining users' trust.
+
 
 # 3. Repository
 [WaveHeaven Repository.](https://github.com/AGR-23/WaveHeaven)
