@@ -29,3 +29,24 @@ Additionally, we should shift our focus more towards the development of the web 
 **What should we stop doing (process problems and bottlenecks)?**
 
 * Most of the team agrees that Emanuel isn't showing enough commitment and interest in the project's development. This is holding us back, as we're experiencing delays in code development and documentation issues. We'll improve this by meeting more frequently and discussing things more closely.
+
+# Retrospective 3
+
+**What should we keep doing (best practices)?**
+
+One of the practices that continues to benefit us is the task assignment based on individual strengths. For example, Jean has taken the lead on browser extensions, while Alejandro has focused on APIs. This specialization has helped us move forward efficiently and produce higher-quality features.
+
+Weekly alignment meetings—though sometimes brief—have proven valuable for tracking the project’s status. Using WhatsApp as our real-time communication channel continues to be effective for clarifying quick doubts and staying in sync.
+
+**What should we start doing (process improvements)?**
+
+We should start using a visual project management tool like Trello or Notion to track tasks and deadlines in a more transparent way. This will help everyone understand who is working on what and what’s pending, especially now that we are integrating more features and moving into data analytics.
+
+Another improvement would be to allocate testing time for each sprint. We often code and deploy without properly testing all features together, which can lead to bugs or misaligned expectations.
+
+**What should we stop doing (process problems and bottlenecks)?**
+
+We should stop assuming that we’ll “catch up later” if someone is falling behind. Instead, we need to address delays as soon as they arise—whether it's due to workload, lack of clarity, or other factors—so we can redistribute or simplify tasks.
+
+Also, we should stop postponing decision-making in meetings. Sometimes we end up revisiting the same discussion points multiple times because we didn’t make a clear decision earlier. It's important we trust our process and move forward with confidence.
+
