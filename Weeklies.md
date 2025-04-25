@@ -289,3 +289,30 @@
 **2. This week:** There was greater recognition by the team about what should be taken into account for UX and we organized our tasks
 
 **3. Obstacle:** Due to the proximity of Easter, many other projects were pending just before it, making it difficult to work on this one.
+
+## Weekly 12 - 25/04/2025
+
+**Alejandro Garcés Ramírez:**
+
+**1. Last week:** I rest.
+
+**2. This week:** I finished the API.
+
+**3. Obstacle:** It was hard to connect the API with the web.
+
+
+**Jean Carlo Londoño:**
+
+**1. Last week:**
+
+**2. This week:**
+
+**3. Obstacle:**
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:**
+
+**2. This week:**
+
+**3. Obstacle:**
