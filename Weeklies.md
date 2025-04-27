@@ -303,16 +303,16 @@
 
 **Jean Carlo Londoño:**
 
-**1. Last week:**
+**1. Last week:** I thought about how to do data analytics for the project.
 
-**2. This week:**
+**2. This week:** I developed the browser extension for the project and performed data analysis.
 
-**3. Obstacle:**
+**3. Obstacle:** Another very large project at the same time, so I had to sleep little to implement everything well.
 
 **Emanuel Gonzalez Quintero:**
 
-**1. Last week:**
+**1. Last week:** Rest and that's it
 
-**2. This week:**
+**2. This week:** Improve audio normalization and pitch
 
-**3. Obstacle:**
+**3. Obstacle:** I didn't prepare the pitch very well and I started late to prepare my part of the work.
