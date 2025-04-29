@@ -313,6 +313,6 @@
 
 **1. Last week:** Rest and that's it
 
-**2. This week:** Improve audio normalization and pitch
+**2. This week:** I improved audio normalization and implemented an intelligence model for the app's presentation, I also presented the pitch.
 
 **3. Obstacle:** I didn't prepare the pitch very well and I started late to prepare my part of the work.
