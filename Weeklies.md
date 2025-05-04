@@ -300,7 +300,6 @@
 
 **3. Obstacle:** It was hard to connect the API with the web.
 
-
 **Jean Carlo Londoño:**
 
 **1. Last week:** I thought about how to do data analytics for the project.
@@ -316,3 +315,29 @@
 **2. This week:** I improved audio normalization and implemented an intelligence model for the app's presentation, I also presented the pitch.
 
 **3. Obstacle:** I didn't prepare the pitch very well and I started late to prepare my part of the work.
+
+## Weekly 13 - 01/05/2025
+
+**Alejandro Garcés Ramírez:**
+
+**1. Last week:** I achieved my goal of connecting the API and we developed the sprint presentation.
+
+**2. This week:** I worked on several subjects, and organized myself for this sprint.
+
+**3. Obstacle:** Since the semester is ending, there are many subjects to attend to.
+
+**Jean Carlo Londoño:**
+
+**1. Last week:** I finished some details of the last sprint and we presented it.
+
+**2. This week:** I've planned a bit with my team how we should proceed.
+
+**3. Obstacle:**  There was no class and there were some important exams to take.
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:** I said the sprint pitch and worked on some details of the sprint.
+
+**2. This week:** I have worked on other courses and preparing to continue with this one.
+
+**3. Obstacle:** There was no class session for the course, but we are doing well.
