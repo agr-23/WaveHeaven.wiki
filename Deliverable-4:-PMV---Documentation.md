@@ -38,6 +38,16 @@
 
 # 3. Usability analysis.
 
+| Comment / Observation | Possible Improvement Action | Improvement Implementation (Yes / No) |
+|------------------------|------------------------------|---------------------------------------|
+| Mixed languages in the interface (e.g., “Sistema Operativo” vs. “Date of Birth”). | Standardize the UI language according to the target market or metric. | Yes |
+| Preset buttons (Flat, Bass Boost, etc.) are too close together and lack context. | Visually separate each preset and add tooltips with brief descriptions. | Yes |
+| In Statistics, the "Volume Over Time" chart axes show raw and overlapping timestamps. | Format the date/time and rotate X-axis labels for better readability. | No |
+| The “Hearing Health Tips” list is very long and uniform, reducing the impact of critical recommendations. | Highlight critical recommendations (in red) and allow filtering or collapsing the list. | No |
+| The “Risk Notifications” summary shows a number without explaining when or why it increases. | Add a tooltip or link: “What are risk notifications?” with details. | No |
+| The app requests continuous microphone access (“Activate Microphone”) without clearly informing how audio data is stored or protected. | Include a privacy/consent notice before requesting permissions, detailing usage, storage, and revocation options. | No |
+| In the “Features” section, icons and text have low contrast against the dark background, making them hard to read. | Increase contrast (brighter colors or lighter background) and add a hover state to enhance readability. | No |
+****
 # 4. Repository.
 
 [WaveHeaven Repository.](https://github.com/AGR-23/WaveHeaven)
