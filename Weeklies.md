@@ -346,11 +346,11 @@
 
 **Alejandro Garcés Ramírez:**
 
-**1. Last week:**
+**1. Last week:** We met and discussed the objectives for the upcoming sprint.
 
-**2. This week:**
+**2. This week:** I’ve completed the workshop.
 
-**3. Obstacle:**
+**3. Obstacle:** It’s finals week in my other courses, which limit my disponibility.
 
 **Jean Carlo Londoño:**
 
