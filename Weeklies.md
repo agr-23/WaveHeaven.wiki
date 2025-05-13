@@ -354,16 +354,16 @@
 
 **Jean Carlo Londoño:**
 
-**1. Last week:**
-
-**2. This week:**
-
-**3. Obstacle:**
+**1. Last week:** Participated in the meeting to outline the sprint objectives.
+  
+**2. This week:** Completed the assigned workshop.
+  
+**3. Obstacle:** Final examinations in my other courses are limiting my available time.
 
 **Emanuel Gonzalez Quintero:**
 
-**1. Last week:** 
-
-**2. This week:** 
-
-**3. Obstacle:** 
+**1. Last week:** Took part in the session to define the sprint goals.
+  
+**2. This week:** Concluded all workshop activities.
+  
+**3. Obstacle:** Preparation for finals in my additional subjects is reducing my capacity.  
