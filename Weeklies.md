@@ -341,3 +341,29 @@
 **2. This week:** I have worked on other courses and preparing to continue with this one.
 
 **3. Obstacle:** There was no class session for the course, but we are doing well.
+
+## Weekly 14 - 08/05/2025
+
+**Alejandro Garcés Ramírez:**
+
+**1. Last week:**
+
+**2. This week:**
+
+**3. Obstacle:**
+
+**Jean Carlo Londoño:**
+
+**1. Last week:**
+
+**2. This week:**
+
+**3. Obstacle:**
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:** 
+
+**2. This week:** 
+
+**3. Obstacle:** 
