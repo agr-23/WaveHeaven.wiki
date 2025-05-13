@@ -26,10 +26,15 @@
 # 2. System design.
 
 ## 2.1. Deployment View
+![Deployment Diagram - WaveHeaven drawio (4) drawio (1)](https://github.com/user-attachments/assets/f0c38ac8-6cec-4403-a4de-8590c58e5822)
 
 ## 2.2. Implementation View
+![Diagrama componentes](https://github.com/user-attachments/assets/8417f9d1-ca1b-403c-97fb-f7c5441b56f4)
 
 ## 2.3. Data Model
+![aiplugin_9cb23b4a-93d0-493f-9ddb-3fd53f7907ac](https://github.com/user-attachments/assets/14f6c093-20a9-4e0e-bba1-b2ab7796ad56)
+
+****
 
 # 3. Usability analysis.
 
