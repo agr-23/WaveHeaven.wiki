@@ -48,6 +48,8 @@ ii. [Retrospective 2](https://github.com/AGR-23/WaveHeaven/wiki/Restrospectives#
 
 iii. [Retrospective 3](https://github.com/AGR-23/WaveHeaven/wiki/Restrospectives#retrospective-3)
 
+iv. [Retrospective 4](https://github.com/AGR-23/WaveHeaven/wiki/Restrospectives#retrospective-4)
+
 ****
 
 # **Activities**
