@@ -50,3 +50,33 @@ We should stop assuming that we’ll “catch up later” if someone is falling 
 
 Also, we should stop postponing decision-making in meetings. Sometimes we end up revisiting the same discussion points multiple times because we didn’t make a clear decision earlier. It's important we trust our process and move forward with confidence.
 
+# Retrospective 4
+
+**What should we keep doing (best practices)?**
+
+One of the most valuable aspects of our team has been how we've evolved from just being classmates into real friends. That bond created an environment of trust, empathy, and support that positively influenced our productivity and attitude. We believe that team chemistry is as important as technical ability, and this experience proved it.
+
+Another strength we should absolutely keep is the sense of ownership each of us developed over the project. Jean with the browser extension, Alejandro with the API, and Emanuel contributing across both technical and creative tasks—each role was meaningful, and the collaboration made the product what it is today.
+
+Weekly meetings, division of work based on strengths, real-time communication via WhatsApp, and the growing use of data analytics made this project not only possible but also very exciting to build.
+
+**What should we start doing (process improvements)?**
+
+While we solved many of our earlier challenges, one habit we want to carry into future projects is to celebrate small wins more often. In this last sprint, we saw that looking back at our progress—especially in the form of reports, graphs, and completed functionalities—motivated us and reminded us of how far we’ve come.
+
+We should also start creating more space for creative experimentation. Some of our best features came from ideas we didn’t initially plan, like the dynamic health tips or the data analytics dashboards. Leaving a margin for innovation within the structure was a great discovery.
+
+**What should we stop doing (process problems and bottlenecks)?**
+
+At this point, most of the problems from early sprints have been addressed. However, one thing we learned is to stop undervaluing the importance of storytelling and communication. We were technically strong from the start, but it wasn't until we really worked on “how to present the idea” that everything clicked. From now on, we'll treat pitching as part of development.
+
+**Final reflections:**
+
+This course—Proyecto Integrador—was more than a technical challenge. It was a space to grow professionally, academically, and personally. We learned about clean architecture, collaboration, UI/UX, API design, analytics, testing, and much more. But above all, we learned what it means to work as a team with purpose and meaning.
+
+Special thanks to Profe Paola, whose guidance, feedback, and dedication helped us elevate the project to a level we’re truly proud of. You’ve inspired us to be more than just developers—you’ve helped shape us as thoughtful creators.
+
+From the bottom of our hearts: thank you. We’ll never forget this experience. 💙
+
+— Team WaveHeaven 🌊🎧
+
