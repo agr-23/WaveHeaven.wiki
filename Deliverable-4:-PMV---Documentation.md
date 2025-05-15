@@ -54,6 +54,7 @@
 
 # 5. Video.
 [WaveHeaven - Sprint #4 Video](https://www.youtube.com/watch?v=B9pXnRJlvI8)
+### Note: Due to problems with the video editor, Alejandro's voice is heard too low. We apologize for the technical failure.
 
 # 6. Project Management.
 
