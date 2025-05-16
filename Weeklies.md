@@ -367,3 +367,29 @@
 **2. This week:** Concluded all workshop activities.
   
 **3. Obstacle:** Preparation for finals in my additional subjects is reducing my capacity.  
+
+## Weekly 15 - 15/05/2025
+
+**Alejandro Garcés Ramírez:**
+
+**1. Last week:** I fixed some details in UX and UI.  I was very busy that week.
+
+**2. This week:** I’ve completed my requirements and presented the data analysis of the project.
+
+**3. Obstacle:** We forgot explain the equalizer of the project. It was very sad, because we spent a lot of time in that.* 
+
+**Jean Carlo Londoño:**
+
+**1. Last week:** I prepared the pitch of the final presentation.
+  
+**2. This week:** I finished all my requirement and in the final presentation I gave my pitch.
+  
+**3. Obstacle:** I thought we only had to present the requirements for Sprint 4, not the entire project. It was quite sad because we actually had the most complete and brilliant project of the entire course.
+
+**Emanuel Gonzalez Quintero:**
+
+**1. Last week:** I finished all workshops of the course and I prepared the documentation for sprint #4.
+  
+**2. This week:** I finished my assigned tasks. In the presentation I explained all my requeriments of the project.
+  
+**3. Obstacle:**  I felt like i should talk a little bit more, because, i was the last member of the group in the presentation to talk.
